@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Demo Suite">
+    <test name="Demo">
+        <classes>
+            <class name="org.tests.HomeTest"/>
+        </classes>
+    </test>
+</suite>
